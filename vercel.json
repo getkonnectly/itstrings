@@ -4,5 +4,12 @@
       "memory": 128,
       "maxDuration": 10
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/createjobhunter",
+      "destination": "https://muse.ai/s/muse-job-hunter-xaxm73ixezq4xu2/Hd5kgoFLQzfxUDrO5xIs0Eg0CKME3emgcNrT79JwJX4",
+      "permanent": false
+    }
+  ]
 }

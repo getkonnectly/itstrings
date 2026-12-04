@@ -378,6 +378,17 @@
   }
   .btn-primary:hover { background: var(--navy2); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(11,31,75,0.18); }
 
+  /* JOB HUNTER BANNER */
+  .jh-banner {
+    margin-top: 48px; padding: 36px 40px; border-radius: 16px;
+    background: linear-gradient(120deg, var(--navy) 0%, var(--blue) 100%);
+    display: flex; align-items: center; justify-content: space-between; gap: 32px;
+  }
+  .jh-eyebrow { font-size: 12px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; color: #93c5fd; margin-bottom: 10px; }
+  .jh-banner h3 { font-family: 'Fraunces', serif; font-size: 28px; font-weight: 500; color: #fff; letter-spacing: -0.5px; margin-bottom: 8px; }
+  .jh-banner p { font-size: 15px; color: rgba(255,255,255,0.7); line-height: 1.7; max-width: 560px; }
+  .jh-banner .btn-white { flex-shrink: 0; }
+
   /* FOOTER */
   footer { padding: 60px 64px 40px; border-top: 1px solid var(--border); background: var(--surface); }
   .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 60px; margin-bottom: 52px; }
@@ -528,6 +539,8 @@
     .project-card { grid-template-columns: 60px 1fr; }
     .cta-band { margin: 0 20px 72px; padding: 48px 24px; }
     .cta-cards { grid-template-columns: 1fr; }
+    .jh-banner { flex-direction: column; align-items: flex-start; padding: 32px 24px; gap: 24px; }
+    .jh-banner h3 { font-size: 24px; }
     .footer-grid { grid-template-columns: 1fr; gap: 28px; }
     .services-header { flex-direction: column; align-items: flex-start; }
     .trust-bar { padding: 20px 20px; gap: 20px; }
@@ -550,6 +563,7 @@
     <li><a href="#services">Services</a></li>
     <li><a href="#work">Our Work</a></li>
     <li><a href="#consulting">Talent Solutions</a></li>
+    <li><a href="/createjobhunter" target="_blank" rel="noopener">Job Hunter</a></li>
     <li><a href="#industries">Industries</a></li>
     <li><a href="#about">About</a></li>
     <li><a href="#contact">Contact</a></li>
@@ -988,6 +1002,14 @@
     </div>
   </div>
   <p style="margin-top:28px;text-align:center;font-size:14px;color:var(--muted);">Are you a Cloud or AI engineer? <a href="javascript:void(0)" onclick="openCandidateModal()" style="color:var(--blue);font-weight:600;text-decoration:none;">Join our talent network →</a></p>
+  <div class="jh-banner fade-up" id="job-hunter">
+    <div>
+      <div class="jh-eyebrow">For Job Seekers · Free AI Tool</div>
+      <h3>Create your own Job Hunter</h3>
+      <p>Set up a personal AI job hunter that searches for roles matching your skills — so the right openings find you.</p>
+    </div>
+    <a href="/createjobhunter" target="_blank" rel="noopener" class="btn-white">Create your own Job Hunter →</a>
+  </div>
 </section>
 
 <!-- CONSULTING STATS -->
